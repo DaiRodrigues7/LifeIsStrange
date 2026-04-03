@@ -1,0 +1,29 @@
+/* Placeholder for images - these would be actual images in production */
+
+/* For now, we'll use CSS gradients as placeholders */
+.image-placeholder {
+  background: linear-gradient(45deg, #8b1e1e, #a72828);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  min-height: 200px;
+}
+
+/* Hero backgrounds */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+              linear-gradient(135deg, #8b1e1e 0%, #a72828 50%, #0e1318 100%);
+}
+
+.cards-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              linear-gradient(135deg, #0e1318 0%, #8b1e1e 100%);
+}
+
+.highlight-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              linear-gradient(135deg, #a72828 0%, #0e1318 100%);
+}

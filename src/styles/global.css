@@ -1,0 +1,159 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap');
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CSS Variables for Life is Strange theme */
+:root {
+  --primary-color: #8b1e1e;
+  --secondary-color: #a12323;
+  --accent-color: #a72828;
+  --dark-bg: #0e1318;
+  --darker-bg: #0b0f14;
+  --card-bg: rgba(20, 27, 34, 0.95);
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.9);
+  --text-muted: rgba(255, 255, 255, 0.7);
+  --border-color: rgba(255, 255, 255, 0.35);
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  --shadow-small: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Layout component styles */
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Placeholder styles for missing images */
+.image-placeholder {
+  background: linear-gradient(45deg, #8b1e1e, #a72828);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  min-height: 200px;
+  border-radius: 4px;
+}
+
+img[src*='/src/assets/'] {
+  background: linear-gradient(45deg, #8b1e1e, #a72828);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  min-height: 200px;
+  border-radius: 4px;
+}
+
+img[src*='/src/assets/']:before {
+  content: 'Image Placeholder';
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(45deg, #8b1e1e, #a72828);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 768px) {
+  :root {
+    --font-size-large: 2.5rem;
+    --font-size-medium: 1.8rem;
+    --font-size-small: 1rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  :root {
+    --font-size-large: 3rem;
+    --font-size-medium: 2rem;
+    --font-size-small: 1.1rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  :root {
+    --font-size-large: 3.75rem;
+    --font-size-medium: 2rem;
+    --font-size-small: 1rem;
+  }
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.mb-30 {
+  margin-bottom: 30px;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mt-30 {
+  margin-top: 30px;
+}
+
+/* Loading states and animations */
+.fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
